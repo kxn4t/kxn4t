@@ -31,7 +31,7 @@
   [🔗 GitHub Repository](https://github.com/kxn4t/vive-ultimate-tracker-poweroff)
 
 #### 🌍 VRChat Apps
-- [VRC World Palette](https://kanameliser.booth.pm/items/8976014)  
+- [VRC World Palette](https://kxn4t.github.io/vrc-world-palette/)  
   *A Windows app for gathering your favorite VRChat worlds into a palette of your own — sort them into folders and tags, browse your VRChat photos world by world, and keep the days you spent there as a diary.*
 
 #### 📖 Books (Authored)
